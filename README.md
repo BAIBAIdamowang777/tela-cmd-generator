@@ -23,6 +23,9 @@ tela 的 `render` 命令有几十个参数，手写一长串容易错。这个�
 
 **要求**：Windows + Python 3.8 以上（安装时勾选 `tcl/tk and IDLE`）。不需要任何第三方库。
 
+> 在 Python 3.12 / 3.14 上实测通过。代码只用到标准库和 tkinter，没用 3.9 以上的语法，
+> 所以 3.8 应该也能跑，但没实测。更低的版本不保证。
+
 双击 `启动.bat`。它会自动找一个带 tkinter 的 `pythonw.exe`。
 
 如果找不到，编辑 `启动.bat` 把 `PYW` 指到你自己的 `pythonw.exe`。
