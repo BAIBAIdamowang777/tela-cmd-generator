@@ -1,0 +1,25 @@
+# Local config: machine-specific paths and saved presets
+tela_cmd_config.json
+
+# Agent workspace memory
+.workbuddy/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
